@@ -33,3 +33,8 @@ Object.assign(STYLE_PRESETS.DREAMY_PINK, {
   heartGlowIntensity:.39,heartOpacity:.62,heartEdgeOpacity:.44,photoGlowOpacity:.14,photoHoverGlow:.23,exposure:.94
 });
 
+
+// V1.5: 20% more background stars in every style; no extra exposure or bloom.
+for (const preset of Object.values(STYLE_PRESETS)) {
+  preset.starCount = Math.round(preset.starCount * 1.20);
+}
